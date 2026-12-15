@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Tensors and model files made by prepare and train
+ZDataSA
+TDataSA
+ZTDataSA
+TTDataSA
+*.mc
